@@ -1,0 +1,66 @@
+
+package model;
+
+public class Cliente {
+    private int idCliente;
+    private String nombre;
+    private int edad;
+    private String correo;
+    private int NumeroCelular;
+
+    public Cliente(int idCliente, String nombre, int edad, String correo, int NumeroCelular) {
+        this.idCliente = idCliente;
+        this.nombre = nombre;
+        this.edad = edad;
+        this.correo = correo;
+        this.NumeroCelular = NumeroCelular;
+    }
+
+    public int getIdCliente() {
+        return idCliente;
+    }
+
+    public void setIdCliente(int idCliente) {
+        this.idCliente = idCliente;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public int getEdad() {
+        return edad;
+    }
+
+    public void setEdad(int edad) {
+        this.edad = edad;
+    }
+
+    public String getCorreo() {
+        return correo;
+    }
+
+    public void setCorreo(String correo) {
+        this.correo = correo;
+    }
+
+    public int getNumeroCelular() {
+        return NumeroCelular;
+    }
+
+    public void setNumeroCelular(int NumeroCelular) {
+        this.NumeroCelular = NumeroCelular;
+    }
+
+    @Override
+    public String toString() {
+        return "Cliente{" + "idCliente=" + idCliente + ", nombre=" + nombre + ", edad=" + edad + ", correo=" + correo + ", NumeroCelular=" + NumeroCelular + '}';
+    }
+    
+    
+    
+}
